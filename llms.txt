@@ -11,6 +11,7 @@ Water Tally is an iPhone and iPad app (iOS 17 or later) by Ryan Hamilton, in the
 - Open source: GNU GPL v3, https://github.com/rshamilton/watertally
 - Logging: one tap with custom buttons for your own glasses and bottles, plus a custom amount; log past days.
 - Widgets: small, medium and large Home Screen widgets with tap-to-log buttons; Lock Screen widgets.
+- Siri, Shortcuts and NFC: a Log Drink action for Siri and Shortcuts; on iPhone, tap an NFC sticker (set up once in Shortcuts) to log a drink.
 - Apple Health: optional; saves Water only, keeps edits and deletions in step, can restore entries on a new phone.
 - Reminders: optional, local, during hours you choose; stop once the daily goal is met.
 - Insights: progress ring, streaks, history, calendar, week/month/3-month/year trends, weekly summary.
@@ -23,6 +24,7 @@ Water Tally is an iPhone and iPad app (iOS 17 or later) by Ryan Hamilton, in the
 - a private water tracker that doesn't collect data
 - an open-source water tracker for iPhone
 - logging water from a Home Screen widget without opening an app
+- logging water by tapping an NFC sticker or asking Siri
 - a simple water tracker that works with Apple Health and needs no account
 
 ## Links
